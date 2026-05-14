@@ -1,0 +1,65 @@
+# USGC Polyimide — amber heat-resistant polymer scheme
+
+theme[main_bg]="#000000"
+theme[main_fg]="#ffbf00"
+theme[title]="#ffff00"
+theme[hi_fg]="#ff6600"
+theme[selected_bg]="#000066"
+theme[selected_fg]="#00ffff"
+theme[inactive_fg]="#4a4a4a"
+theme[graph_text]="#ffff00"
+theme[meter_bg]="#333333"
+theme[proc_misc]="#ffbf00"
+
+# Box outlines
+theme[cpu_box]="#ffbf00"
+theme[mem_box]="#ff6600"
+theme[net_box]="#660000"
+theme[proc_box]="#00a645"
+
+theme[div_line]="#333333"
+
+# Temperature
+theme[temp_start]="#00a645"
+theme[temp_mid]="#ffbf00"
+theme[temp_end]="#ff0000"
+
+# CPU graph (amber -> orange)
+theme[cpu_start]="#ffbf00"
+theme[cpu_mid]="#ff6600"
+theme[cpu_end]="#ff0000"
+
+# Memory free
+theme[free_start]="#ffbf00"
+theme[free_mid]="#ffff00"
+theme[free_end]="#ffffff"
+
+# Memory cached
+theme[cached_start]="#00a645"
+theme[cached_mid]="#00ff00"
+theme[cached_end]="#00ffff"
+
+# Memory available
+theme[available_start]="#ffbf00"
+theme[available_mid]="#ff6600"
+theme[available_end]="#660000"
+
+# Memory used
+theme[used_start]="#ffbf00"
+theme[used_mid]="#ff6600"
+theme[used_end]="#ff0000"
+
+# Download
+theme[download_start]="#000066"
+theme[download_mid]="#0000ff"
+theme[download_end]="#00ffff"
+
+# Upload
+theme[upload_start]="#ffbf00"
+theme[upload_mid]="#ff6600"
+theme[upload_end]="#ff0000"
+
+# Process box
+theme[process_start]="#00a645"
+theme[process_mid]="#ffbf00"
+theme[process_end]="#ff6600"
